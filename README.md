@@ -1,5 +1,7 @@
 # skateboard-mvp
 
+> **Moved.** This skill now lives in [somu-kit](https://github.com/abhisekmazumdar/somu-kit) as `core/skills/skateboard-mvp`. This repo is archived.
+
 A Claude Code (and Codex) skill for planning features as thin, usable releases instead of component by component. It's based on Henrik Kniberg's [Making sense of MVP](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp): build the skateboard, then the bicycle, then the motorcycle. Don't build one wheel at a time.
 
 When you ask Claude to plan, scope or break down a feature idea, the skill makes it:
